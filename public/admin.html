@@ -1,88 +1,165 @@
-<!DOCTYPE html>
-<html lang="ru">
+<!doctype html>
+<html lang="ru" data-theme="dark">
 
 <head>
-  <link rel="manifest" href="/manifest.json">
-  <link rel="apple-touch-icon" href="/icons/icon-192.png">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#1c1c1e">
-  <title>NovaChat · Админ-панель</title>
-  <script>
-    (function () {
-      var pref = localStorage.getItem('novachat_theme') || 'system';
-      var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      document.documentElement.dataset.theme = pref === 'system' ? (dark ? 'dark' : 'light') : pref;
-      document.documentElement.lang = 'ru';
-    })();
-  </script>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>NovaControl</title>
+  <link rel="stylesheet" href="/admin.css" />
 </head>
 
-<body class="page-admin">
-  <header class="bar">
-    <button id="backToChats" class="icon-btn" type="button" data-icon="chevron" data-icon-size="24"
-      aria-label="Back"></button>
-    <h1 class="bar-title">Админ-панель</h1>
-    <span class="bar-spacer"></span>
-  </header>
+<body>
+  <!-- Вход: пароль, затем код из Google Authenticator -->
+  <div id="login" class="login" hidden>
+    <section class="card">
+      <div class="brand">NovaControl</div>
+      <p class="muted small">
+        Вход только для администраторов NovaChat. Нужны пароль и код из
+        приложения.
+      </p>
 
-  <div id="adminDenied" class="admin-denied" hidden>
-    <p class="empty-title">Нет доступа</p>
-    <p class="empty-sub">Эта страница только для администраторов NovaChat.</p>
+      <form id="stepPassword" class="form" novalidate>
+        <label class="field">
+          <span>Email или телефон</span>
+          <input id="contact" type="text" autocomplete="username" />
+        </label>
+        <label class="field">
+          <span>Пароль</span>
+          <input id="password" type="password" autocomplete="current-password" />
+        </label>
+        <button class="primary" type="submit">Далее</button>
+      </form>
+
+      <form id="stepSetup" class="form" novalidate hidden>
+        <h2>Настройка 2FA</h2>
+        <p class="muted small">
+          Откройте Google Authenticator, нажмите + и выберите «Сканировать
+          QR-код». Наведите камеру на код ниже.
+        </p>
+        <div class="qr">
+          <img id="qrImg" alt="QR-код для Google Authenticator" hidden />
+        </div>
+        <p id="qrFallback" class="muted small" hidden>
+          QR-код не загрузился. Добавьте ключ вручную: «Ввести ключ
+          настройки», тип «основан на времени».
+        </p>
+        <p class="muted small">Ключ для ручного ввода:</p>
+        <div class="secret" id="secretText"></div>
+        <label class="field">
+          <span>Код из приложения</span>
+          <input id="setupCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" />
+        </label>
+        <button class="primary" type="submit">Подтвердить и войти</button>
+      </form>
+
+      <form id="stepTotp" class="form" novalidate hidden>
+        <p class="muted small">
+          Введите код из Google Authenticator. Он меняется каждые 30 секунд.
+        </p>
+        <label class="field">
+          <span>Код</span>
+          <input id="totpCode" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" />
+        </label>
+        <button class="primary" type="submit">Войти</button>
+      </form>
+
+      <p id="loginError" class="msg error" hidden></p>
+      <button id="backBtn" class="link" type="button" hidden>Назад</button>
+    </section>
   </div>
 
-  <main id="adminMain" class="admin-main" hidden>
-    <section class="admin-card">
-      <h2 class="admin-h">Тех. работы</h2>
-      <p id="announceState" class="announce-state"></p>
-
-      <p class="label">Закрыть через</p>
-      <div id="minutesSeg" class="segmented" style="--count: 4;">
-        <span class="seg-thumb"></span>
-        <button type="button" class="seg" data-value="5">5 мин</button>
-        <button type="button" class="seg" data-value="10">10 мин</button>
-        <button type="button" class="seg" data-value="30">30 мин</button>
-        <button type="button" class="seg" data-value="60">1 ч</button>
+  <!-- Панель NovaControl -->
+  <div id="panel" hidden>
+    <header class="top">
+      <div class="brand">NovaControl</div>
+      <div class="who">
+        <span id="whoName"></span>
+        <span id="whoRole" class="badge"></span>
       </div>
+      <div class="spacer"></div>
+      <span id="sessionLeft" class="muted small"></span>
+      <button id="logoutBtn" class="ghost" type="button">Выйти</button>
+    </header>
 
-      <p class="label">Причина</p>
-      <div id="reasonSeg" class="segmented">
-        <span class="seg-thumb"></span>
-        <button type="button" class="seg" data-value="fix">Тех. исправления</button>
-        <button type="button" class="seg" data-value="update">Обновление</button>
+    <div class="layout">
+      <nav class="side">
+        <p class="nav-title">Разделы</p>
+        <button id="navUsers" class="nav-item" type="button" data-section="users" hidden>
+          Пользователи
+        </button>
+        <button id="navRestrictions" class="nav-item" type="button" data-section="restrictions" hidden>
+          Модерация
+        </button>
+        <button id="navNotices" class="nav-item" type="button" data-section="notices" hidden>Уведомления бота</button>
+        <button id="navReports" class="nav-item" type="button" data-section="reports" hidden>
+          Жалобы
+        </button>
+        <button id="navRoles" class="nav-item" type="button" data-section="roles" hidden>
+          Роли и права
+        </button>
+        <button id="navAudit" class="nav-item" type="button" data-section="audit" hidden>
+          Журнал действий
+        </button>
+
+        <p class="nav-title">Скоро</p>
+        <button class="nav-item" type="button" disabled>Аналитика</button>
+        <button class="nav-item" type="button" disabled>Nova+</button>
+        <button class="nav-item" type="button" disabled>Безопасность</button>
+        <button class="nav-item" type="button" disabled>
+          Инструменты разработчика
+        </button>
+      </nav>
+
+      <div class="content">
+        <p id="panelMsg" class="msg" hidden></p>
+        <section id="secUsers" hidden></section>
+        <section id="secRestrictions" hidden></section>
+
+        <section id="secRoles" hidden>
+          <h2>Роли и права</h2>
+          <p class="muted small">
+            Право проверяет сервер на каждом запросе. Выдавать и снимать можно
+            только роли ниже своей. Founder задаётся в .env и здесь не
+            меняется.
+          </p>
+          <h3>Что умеет каждая роль</h3>
+          <div id="rolesDefs"></div>
+          <h3>Выданные роли</h3>
+          <div id="rolesAssigned"></div>
+          <h3>Выдать роль</h3>
+          <div id="rolesGrant"></div>
+        </section>
+
+        <section id="secAudit" hidden>
+          <h2>Журнал действий</h2>
+          <p class="muted small">
+            Записи только добавляются. Каждая хранит отпечаток предыдущей,
+            поэтому подмену видно.
+          </p>
+          <div id="chainBanner" class="banner" hidden></div>
+          <div class="toolbar">
+            <select id="auditAction" class="field-input"></select>
+            <button id="auditRefresh" class="ghost" type="button">
+              Обновить
+            </button>
+          </div>
+          <div id="auditList"></div>
+        </section>
+
+        <section id="secNotices" hidden></section>
+        <section id="secReports" hidden></section>
       </div>
+    </div>
+  </div>
 
-      <p id="previewText" class="preview"></p>
-      <button id="sendMaint" class="btn btn-primary" type="button">Отправить объявление</button>
-
-      <p class="label">Информационное объявление</p>
-      <textarea id="infoText" class="field textarea" rows="2" maxlength="300" placeholder="Текст объявления"></textarea>
-      <button id="sendInfo" class="btn btn-primary" type="button">Опубликовать</button>
-
-      <button id="endAnnounce" class="btn btn-danger" type="button">Убрать объявление и завершить тех. работы</button>
-    </section>
-
-    <section class="admin-card">
-      <h2 class="admin-h">Жалобы</h2>
-      <ul id="reportList" class="user-list"></ul>
-      <p id="reportsEmpty" class="hint-center" hidden>Открытых жалоб нет</p>
-    </section>
-
-    <section class="admin-card">
-      <h2 class="admin-h">Пользователи</h2>
-      <input id="userQuery" class="field" type="search" placeholder="Юзернейм" autocomplete="off" autocapitalize="off"
-        spellcheck="false">
-      <ul id="userList" class="user-list"></ul>
-    </section>
-  </main>
-
-  <div id="toast" class="toast" role="status"></div>
-
-  <script src="common.js"></script>
-  <script src="admin-app.js"></script>
-  <script src="pwa.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="/admin.js"></script>
+  <script src="/admin-reports.js"></script>
+  <script src="/admin-rules.js"></script>
+  <script src="/admin-moderation.js"></script>
+  <script src="/admin-plus.js"></script>
+  <script src="/admin-notices.js"></script>
 </body>
 
 </html>

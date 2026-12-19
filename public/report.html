@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Жалоба, NovaChat</title>
+  <link rel="icon" type="image/webp" href="/logo.webp" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="rep-page" id="repPage">
+    <div class="rep-card">
+      <h1 class="rep-title">Жалоба на нарушение</h1>
+      <p class="rep-lead">Опишите нарушение. Жалоба попадёт к модераторам NovaChat, а ответ придёт на указанный контакт.</p>
+
+      <form id="form" class="rep-form" novalidate>
+        <div class="rep-field">
+          <span>Кто нарушает?</span>
+          <div class="rep-seg">
+            <button type="button" class="active" data-type="user">Пользователь</button>
+            <button type="button" data-type="conv">Канал или группа</button>
+            <button type="button" data-type="other">Другое</button>
+          </div>
+        </div>
+
+        <label class="rep-field">
+          <span id="targetLabel">@username пользователя</span>
+          <input id="target" type="text" maxlength="80" autocomplete="off" placeholder="@username" />
+        </label>
+
+        <label class="rep-field">
+          <span>Причина</span>
+          <select id="reason">
+            <option value="">Выберите причину</option>
+            <option value="spam">Спам или реклама</option>
+            <option value="abuse">Оскорбления или угрозы</option>
+            <option value="fraud">Мошенничество, просьба кодов или денег</option>
+            <option value="impersonation">Выдаёт себя за другого человека</option>
+            <option value="violence">Призывы к насилию или самоповреждению</option>
+            <option value="illegal">Незаконный контент</option>
+            <option value="child">Материалы с участием детей</option>
+            <option value="other">Другое</option>
+          </select>
+        </label>
+
+        <label class="rep-field">
+          <span>Опишите нарушение</span>
+          <textarea id="details" rows="6" maxlength="1000" placeholder="Что произошло, когда и где. Ссылки и текст сообщений приветствуются."></textarea>
+        </label>
+
+        <label class="rep-field">
+          <span>Email или телефон для ответа</span>
+          <input id="contact" type="text" maxlength="120" autocomplete="email" placeholder="mail@example.com" />
+        </label>
+
+        <label class="rep-check">
+          <input id="confirm" type="checkbox" />
+          <span>Сообщаю, что информация в жалобе верна</span>
+        </label>
+
+        <p id="error" class="rep-error hidden"></p>
+        <button id="submit" class="rep-submit" type="submit">Отправить</button>
+      </form>
+
+      <div id="done" class="rep-done">
+        <img src="/logo.svg" alt="" width="104" height="104" />
+        <h2>Жалоба отправлена</h2>
+        <p>Спасибо, мы её рассмотрим. Ответ придёт на указанный контакт.</p>
+      </div>
+    </div>
+  </main>
+  <script src="/report.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+﻿C:\Users\maksi\Documents\novachat\public\account.js:52: form.append(el("h2", "", "Удалить аккаунт"));
+C:\Users\maksi\Documents\novachat\public\account.js:58: label.append(el("span", "", "Пароль для подтверждения"));
+C:\Users\maksi\Documents\novachat\public\account.js:66: const cancel = el("button", "ghost-btn", "Отмена");
+C:\Users\maksi\Documents\novachat\public\account.js:68: const confirm = el("button", "primary-btn danger-btn", "Удалить навсегда");
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:61: return until === null ? "навсегда" : "до " + formatDate(until);
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:114: throw new Error("Нет связи с сервером", { cause: err });
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:118: throw new Error("Сессия закончилась. Войдите снова");
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:121: if (!res.ok) throw new Error(data.error ? data.error : "Ошибка сервера");
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:139: const find = button("Найти", () => search(query.value), "primary");
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:149: el("h2", "", "Пользователи"),
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:171: say(box.msg, "Введите ID, @username или имя", true);
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:189: box.results.replaceChildren(el("p", "muted", "Никого не найдено."));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:216: box.card.replaceChildren(el("p", "muted", "Загружаем..."));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:240: status.append(el("span", "badge", "роль: " + roleTitle(u.role)));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:247: " · аккаунт создан " +
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:249: " · активных сеансов: " +
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:259: "Причина: " + u.reason + ". Срок: " + untilText(u.until) + ".",
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:328: buttons.append(button("Заморозить", () => restrict(u, "freeze")));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:331: button("Заблокировать", () => restrict(u, "ban"), "primary danger"),
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:341: say(box.msg, "Окно выбора правила не загружено. Обновите страницу", true);
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:358: say(box.msg, "Записано в журнал. Пользователь уведомлён.");
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:380: say(msgBox, "Снято. Записано в журнал, пользователь уведомлён."),
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:393: toolbar.append(button("Обновить", () => loadRestrictions()));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:396: el("h2", "", "Модерация"),
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:425: box.list.replaceChildren(el("p", "muted", "Активных ограничений нет."));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:444: " · срок " +
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:446: " · с " +
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:451: actions.append(button("Открыть", () => openFromList(row.userId)));
+C:\Users\maksi\Documents\novachat\public\admin-moderation.js:457: button("Снять", () =>
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:88: throw new Error("Нет связи с сервером", { cause: err });
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:92: throw new Error("Сессия закончилась. Войдите снова");
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:95: if (!res.ok) throw new Error(data.error ? data.error : "Ошибка сервера");
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:123: button("Обновить", () => load()),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:129: el("h2", "", "Жалобы"),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:144: "Причина просмотра текста (минимум 10 символов). Просмотр запишется в журнал.",
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:148: note("Укажите причину от 10 символов", true);
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:159: el("p", "muted small", "Просмотр записан в журнал."),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:180: note("Решение записано в журнал");
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:195: head.append(el("span", "badge rep-urgent", "срочно"));
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:217: box.append(el("div", "small", "На кого: " + name + handle));
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:223: box.append(el("div", "small", "Кто пожаловался: " + reporterName));
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:227: el("div", "small", "Контакт для ответа: " + report.reporterContact),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:241: button("Показать текст сообщения", () => viewText(report, slot)),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:246: button("Принять", () => decide(report, "resolved"), "primary"),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:247: button("Отклонить", () => decide(report, "dismissed")),
+C:\Users\maksi\Documents\novachat\public\admin-reports.js:258: list.append(el("p", "muted", "Жалоб по этому фильтру нет."));
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:35: if (!data.ok) throw new Error("Не удалось загрузить правила");
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:76: el("h2", "", opts.title ? opts.title : "Выберите правило"),
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:80: ruleField.append(el("span", "", "Правило"));
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:93: dayField.append(el("span", "", "Срок"));
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:105: commentField.append(el("span", "", "Комментарий (необязательно)"));
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:115: const cancel = el("button", "ghost", "Отмена");
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:117: const ok = el("button", "primary", "Подтвердить");
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:158: showError("Выберите правило из списка");
+C:\Users\maksi\Documents\novachat\public\admin-rules.js:162: showError("Напишите решение (от 3 символов), если нарушения нет");
+C:\Users\maksi\Documents\novachat\public\admin.html:18: приложения (2FA).
+C:\Users\maksi\Documents\novachat\public\admin.js:140: return Math.floor(total / 60) + " ч " + (total % 60) + " мин";
+C:\Users\maksi\Documents\novachat\public\admin.js:161: throw new Error("Нет связи с сервером. Запущен ли node server.js?", {
+C:\Users\maksi\Documents\novachat\public\admin.js:168: const error = new Error(data.error ? data.error : "Ошибка сервера");
+C:\Users\maksi\Documents\novachat\public\admin.js:257: loginError("Введите email или телефон и пароль");
+C:\Users\maksi\Documents\novachat\public\admin.js:363: panelMsg("У вашей роли пока нет разделов. Обратитесь к Founder.", true);
+C:\Users\maksi\Documents\novachat\public\admin.js:371: leave("Срок сессии истёк. Войдите снова");
+C:\Users\maksi\Documents\novachat\public\admin.js:374: setText("sessionLeft", "Сессия: ещё " + formatLeft(left));
+C:\Users\maksi\Documents\novachat\public\admin.js:383: () => leave("Вы долго не были активны. Войдите снова"),
+C:\Users\maksi\Documents\novachat\public\admin.js:389: if (err.status === 401) leave("Сессия закончилась. Войдите снова");
+C:\Users\maksi\Documents\novachat\public\admin.js:432: leave("Сессия закончилась. Войдите снова");
+C:\Users\maksi\Documents\novachat\public\admin.js:484: el("span", "muted small", "ранг " + d.rank),
+C:\Users\maksi\Documents\novachat\public\admin.js:496: if (grantedBy === "env") return "назначен автоматически";
+C:\Users\maksi\Documents\novachat\public\admin.js:498: return "выдал: " + (who ? who.name : shortId(grantedBy));
+C:\Users\maksi\Documents\novachat\public\admin.js:504: list.append(el("p", "muted", "Роли пока никому не выданы."));
+C:\Users\maksi\Documents\novachat\public\admin.js:528: const btn = el("button", "ghost", "Снять роль");
+C:\Users\maksi\Documents\novachat\public\admin.js:533: line.append(el("span", "muted small", "задаётся в .env"));
+C:\Users\maksi\Documents\novachat\public\admin.js:553: panelMsg("Роль снята", false);
+C:\Users\maksi\Documents\novachat\public\admin.js:565: el("p", "muted", "У вашей роли нет ролей ниже для выдачи."),
+C:\Users\maksi\Documents\novachat\public\admin.js:573: const findBtn = el("button", "ghost", "Найти");
+C:\Users\maksi\Documents\novachat\public\admin.js:576: const chosen = el("p", "muted small", "Пользователь не выбран");
+C:\Users\maksi\Documents\novachat\public\admin.js:584: const grantBtn = el("button", "primary", "Выдать роль");
+C:\Users\maksi\Documents\novachat\public\admin.js:590: panelMsg("Введите @username или имя", true);
+C:\Users\maksi\Documents\novachat\public\admin.js:600: found.append(el("p", "muted small", "Никого не найдено"));
+C:\Users\maksi\Documents\novachat\public\admin.js:624: panelMsg("Сначала найдите и выберите пользователя", true);
+C:\Users\maksi\Documents\novachat\public\admin.js:641: panelMsg("Роль выдана", false);
+C:\Users\maksi\Documents\novachat\public\admin.js:657: const all = el("option", "", "Все действия");
+C:\Users\maksi\Documents\novachat\public\admin.js:677: list.append(el("p", "muted", "Записей по этому фильтру нет."));
+C:\Users\maksi\Documents\novachat\public\admin.js:694: "Кто: " + who + (r.target ? " · объект: " + shortId(r.target) : ""),
+C:\Users\maksi\Documents\novachat\public\animations.js:156: head.append(backBtn, el("h2", "", "Плавные анимации"));
+C:\Users\maksi\Documents\novachat\public\animations.js:166: const cancelBtn = el("button", "sheet-item cancel", "Отмена");
+C:\Users\maksi\Documents\novachat\public\animations.js:220: list.append(el("div", "sgroup-title", "Что анимировать"));
+C:\Users\maksi\Documents\novachat\public\animations.js:261: demo.append(el("div", "sgroup-title", "Пример"));
+C:\Users\maksi\Documents\novachat\public\animations.js:265: bubble.append(el("span", "msg-text", "Так выглядит новое сообщение"));
+C:\Users\maksi\Documents\novachat\public\animations.js:267: const again = el("button", "ghost-btn", "Показать ещё раз");
+C:\Users\maksi\Documents\novachat\public\app.js:55: let me = null; // свой аккаунт (копия из db.js)
+C:\Users\maksi\Documents\novachat\public\app.js:206: if (d.toDateString() === today.toDateString()) return "Сегодня";
+C:\Users\maksi\Documents\novachat\public\app.js:207: if (d.toDateString() === yesterday.toDateString()) return "Вчера";
+C:\Users\maksi\Documents\novachat\public\app.js:302: flash(err && err.message ? err.message : "Что-то пошло не так");
+C:\Users\maksi\Documents\novachat\public\app.js:465: () => flash("Скопировано"),
+C:\Users\maksi\Documents\novachat\public\app.js:466: () => flash("Не удалось скопировать"),
+C:\Users\maksi\Documents\novachat\public\app.js:470: flash("Браузер не разрешил копирование");
+C:\Users\maksi\Documents\novachat\public\app.js:480: flash(on ? "Пользователь заблокирован" : "Пользователь разблокирован"),
+C:\Users\maksi\Documents\novachat\public\app.js:487: return menuItem("Разблокировать", "act-unlock", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:505: menuItem("Открыть профиль", "user", () => NovaUserView.open(other.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:523: menuItem("Очистить историю", "act-history", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:524: confirmDo("Очистить историю? Сообщения исчезнут только у вас.", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:543: menuItem("Очистить историю", "act-history", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:544: confirmDo("Очистить историю? Сообщения исчезнут только у вас.", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:551: menuItem("Информация о канале", "act-users", () => openManage(conv.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:555: menuItem("Отписаться", "bell-off", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:562: menuItem("Участники и настройки", "act-users", () => openManage(conv.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:569: () => confirmDo("Покинуть группу?", () => NovaDB.deleteChat(conv.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:581: menuItem("Открыть профиль", "user", () => NovaUserView.open(person.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:585: menuItem("Написать", "comment", () => openPrivateChat(person.id)),
+C:\Users\maksi\Documents\novachat\public\app.js:632: menuItem("Комментарии", "comment", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:639: menuItem("Ответить", "act-reply", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:645: items.push(menuItem("Копировать", "act-copy", () => copyText(msg.text)));
+C:\Users\maksi\Documents\novachat\public\app.js:646: items.push(menuItem("Переслать", "forward", () => openForward(msg)));
+C:\Users\maksi\Documents\novachat\public\app.js:650: items.push(menuItem("Открепить", "act-unpin", () => pinIt(conv, null)));
+C:\Users\maksi\Documents\novachat\public\app.js:651: else items.push(menuItem("Закрепить", "pin", () => pinIt(conv, msg.id)));
+C:\Users\maksi\Documents\novachat\public\app.js:655: menuItem("Редактировать", "edit", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:685: confirmDo("Удалить сообщение у всех?", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:697: confirmDo("Удалить сообщение только у вас?", () =>
+C:\Users\maksi\Documents\novachat\public\app.js:712: sheet.append(el("p", "sheet-title", "Переслать в..."));
+C:\Users\maksi\Documents\novachat\public\app.js:719: list.append(el("div", "empty-list", "Некуда переслать"));
+C:\Users\maksi\Documents\novachat\public\app.js:732: flash("Переслано");
+C:\Users\maksi\Documents\novachat\public\app.js:739: const cancel = el("button", "sheet-item cancel", "Отмена");
+C:\Users\maksi\Documents\novachat\public\app.js:789: span.append(el("span", "preview-text", "Нет сообщений"));
+C:\Users\maksi\Documents\novachat\public\app.js:892: if (q && chats.length) nodes.push(el("li", "list-title", "Чаты"));
+C:\Users\maksi\Documents\novachat\public\app.js:894: if (q && channels.length) nodes.push(el("li", "list-title", "Каналы"));
+C:\Users\maksi\Documents\novachat\public\app.js:896: if (q && people.length) nodes.push(el("li", "list-title", "Пользователи"));
+C:\Users\maksi\Documents\novachat\public\app.js:900: el("li", "empty-list", q ? "Ничего не найдено" : "Чатов пока нет"),
+C:\Users\maksi\Documents\novachat\public\app.js:930: if (NovaDB.isBlocked(otherId(conv))) return "заблокирован";
+C:\Users\maksi\Documents\novachat\public\app.js:1055: (msg.edited ? "изм. " : "") + formatTime(msg.time),
+C:\Users\maksi\Documents\novachat\public\app.js:1083: el("div", "fwd-label", "Переслано от " + senderName(msg.fwd.from)),
+C:\Users\maksi\Documents\novachat\public\app.js:1141: ? "Комментарии · " + formatCompact(comments.length)
+C:\Users\maksi\Documents\novachat\public\app.js:1168: if (conv.kind === "group") return "В группе пока нет сообщений";
+C:\Users\maksi\Documents\novachat\public\app.js:1169: if (conv.kind === "bot") return "Пока нет уведомлений";
+C:\Users\maksi\Documents\novachat\public\app.js:1236: : "Ответ: " + senderName(mode.msg.from);
+C:\Users\maksi\Documents\novachat\public\app.js:1288: app.classList.add("chat-open"); // на телефоне чат выезжает поверх списка
+C:\Users\maksi\Documents\novachat\public\app.js:1360: .then(() => flash("Пользователь разблокирован"))
+C:\Users\maksi\Documents\novachat\public\app.js:1507: if (!me) throw new Error("Сначала войдите в аккаунт");
+C:\Users\maksi\Documents\novachat\public\auth.js:47: let kind = "email"; // email | phone (при регистрации)
+C:\Users\maksi\Documents\novachat\public\auth.js:101: if (out.name.length < 2) throw new Error("Имя: не короче 2 символов");
+C:\Users\maksi\Documents\novachat\public\auth.js:114: throw new Error("Этот @username зарезервирован");
+C:\Users\maksi\Documents\novachat\public\auth.js:118: if (taken) throw new Error("Этот @username уже занят");
+C:\Users\maksi\Documents\novachat\public\auth.js:126: throw new Error("Дата рождения не может быть в будущем");
+C:\Users\maksi\Documents\novachat\public\auth.js:135: if (!me) throw new Error("Сначала войдите в аккаунт");
+C:\Users\maksi\Documents\novachat\public\auth.js:144: window.alert("Не удалось сохранить: " + err.message);
+C:\Users\maksi\Documents\novachat\public\auth.js:156: if (!me) throw new Error("Не удалось открыть аккаунт. Попробуйте ещё раз");
+C:\Users\maksi\Documents\novachat\public\auth.js:165: window.startApp(user); // запускает чаты из app.js
+C:\Users\maksi\Documents\novachat\public\auth.js:287: showError(regError, "Введите имя (от 2 символов)");
+C:\Users\maksi\Documents\novachat\public\auth.js:300: showError(regError, "Пароль должен быть не короче 8 символов");
+C:\Users\maksi\Documents\novachat\public\auth.js:327: showError(codeError, "Сначала запросите код");
+C:\Users\maksi\Documents\novachat\public\auth.js:333: showError(codeError, "Введите 6 цифр");
+C:\Users\maksi\Documents\novachat\public\db.js:76: throw new Error("Нет связи с сервером. Запущен ли node server.js?", {
+C:\Users\maksi\Documents\novachat\public\db.js:83: const error = new Error(data.error ? data.error : "Ошибка сервера");
+C:\Users\maksi\Documents\novachat\public\db.js:271: if (!conv || !state.me) return Promise.reject(new Error("Чат не найден"));
+C:\Users\maksi\Documents\novachat\public\groups.js:159: if (isOwner(conv, id)) return "создатель";
+C:\Users\maksi\Documents\novachat\public\groups.js:160: if (isAdmin(conv, id)) return "администратор";
+C:\Users\maksi\Documents\novachat\public\groups.js:177: NovaChats.flash(err && err.message ? err.message : "Ошибка");
+C:\Users\maksi\Documents\novachat\public\groups.js:239: const cancel = el("button", "sheet-item cancel", "Отмена");
+C:\Users\maksi\Documents\novachat\public\groups.js:289: const label = nameOf(id) + (id === me.id ? " (вы)" : "");
+C:\Users\maksi\Documents\novachat\public\groups.js:324: reject(new Error("Выберите изображение"));
+C:\Users\maksi\Documents\novachat\public\groups.js:352: blob ? resolve(blob) : reject(new Error("Не удалось сжать фото")),
+C:\Users\maksi\Documents\novachat\public\groups.js:359: reject(new Error("Не удалось открыть изображение"));
+C:\Users\maksi\Documents\novachat\public\groups.js:377: NovaChats.flash(isBanner ? "Баннер обновлён" : "Фото обновлено");
+C:\Users\maksi\Documents\novachat\public\groups.js:389: NovaChats.flash("Удалено");
+C:\Users\maksi\Documents\novachat\public\groups.js:411: pick(isBanner ? "Баннер" : "Фото", items);
+C:\Users\maksi\Documents\novachat\public\groups.js:442: pick("Создать", [
+C:\Users\maksi\Documents\novachat\public\groups.js:452: if (currentMe().channel) fail(new Error("У вас уже есть канал"));
+C:\Users\maksi\Documents\novachat\public\groups.js:464: form.append(el("h2", "", isChannel ? "Новый канал" : "Новая группа"));
+C:\Users\maksi\Documents\novachat\public\groups.js:466: const nameInput = field(form, "Название", 48);
+C:\Users\maksi\Documents\novachat\public\groups.js:467: const aboutInput = isChannel ? fieldArea(form, "Описание", 120) : null;
+C:\Users\maksi\Documents\novachat\public\groups.js:471: ? "Администраторы (@username через запятую)"
+C:\Users\maksi\Documents\novachat\public\groups.js:472: : "Участники (@username через запятую)",
+C:\Users\maksi\Documents\novachat\public\groups.js:488: const cancel = el("button", "ghost-btn", "Отмена");
+C:\Users\maksi\Documents\novachat\public\groups.js:490: const submit = el("button", "primary-btn", "Создать");
+C:\Users\maksi\Documents\novachat\public\groups.js:541: fab.setAttribute("aria-label", "Создать группу или канал");
+C:\Users\maksi\Documents\novachat\public\groups.js:585: head.append(iconBtn("back", "Назад", goBack), el("h2", "", title));
+C:\Users\maksi\Documents\novachat\public\groups.js:636: top.append(iconBtn("back", "Назад", goBack));
+C:\Users\maksi\Documents\novachat\public\groups.js:662: actionBtn("edit", "Изменить", () =>
+C:\Users\maksi\Documents\novachat\public\groups.js:669: actionBtn("bell-off", "Отписаться", () => leaveChat(conv)),
+C:\Users\maksi\Documents\novachat\public\groups.js:673: actionBtn("bell", "Подписаться", () => subscribe(conv, true)),
+C:\Users\maksi\Documents\novachat\public\groups.js:676: actions.append(actionBtn("more", "Ещё", () => moreMenu(conv)));
+C:\Users\maksi\Documents\novachat\public\groups.js:681: valueRow(conv.about ? conv.about : "Описание не указано", "Описание"),
+C:\Users\maksi\Documents\novachat\public\groups.js:687: creatorBox.append(el("div", "gm-sec-title", "Создатель"));
+C:\Users\maksi\Documents\novachat\public\groups.js:746: .then(() => NovaChats.flash(on ? "Вы подписались" : "Вы отписались"))
+C:\Users\maksi\Documents\novachat\public\groups.js:772: NovaChats.flash("Удалено");
+C:\Users\maksi\Documents\novachat\public\groups.js:836: node.append(titleBar(isChannel ? "Канал" : "Группа"));
+C:\Users\maksi\Documents\novachat\public\groups.js:842: cameraButton("gm-banner-cam", "Сменить баннер", () =>
+C:\Users\maksi\Documents\novachat\public\groups.js:854: cameraButton("gm-avcam", "Сменить фото", () => photoMenu(conv, "avatar")),
+C:\Users\maksi\Documents\novachat\public\groups.js:873: aboutInput = fieldArea(form, "Описание", 120);
+C:\Users\maksi\Documents\novachat\public\groups.js:879: const save = el("button", "primary-btn", "Сохранить");
+C:\Users\maksi\Documents\novachat\public\groups.js:887: fail(new Error("Название: не короче " + min + " символов"));
+C:\Users\maksi\Documents\novachat\public\groups.js:895: NovaChats.flash("Сохранено");
+C:\Users\maksi\Documents\novachat\public\groups.js:903: NovaChats.flash("Скоро: этот раздел появится в следующих версиях");
+C:\Users\maksi\Documents\novachat\public\groups.js:907: setRow("Тип канала", "g-globe", "#4d7ff0", "Публичный", () =>
+C:\Users\maksi\Documents\novachat\public\groups.js:922: setRow("Ссылки-приглашения", "g-link", "#2fb3c4", "", soon),
+C:\Users\maksi\Documents\novachat\public\groups.js:940: setRow("Удалённые пользователи", "g-remove", "#8a95a3", "", soon),
+C:\Users\maksi\Documents\novachat\public\groups.js:941: setRow("Последние действия", "g-clock", "#a174e6", "", soon),
+C:\Users\maksi\Documents\novachat\public\groups.js:971: const btn = el("button", "primary-btn gadd-btn", "Добавить");
+C:\Users\maksi\Documents\novachat\public\groups.js:981: fail(new Error("Пользователь с таким @username не найден"));
+C:\Users\maksi\Documents\novachat\public\groups.js:985: fail(new Error("Уже в списке"));
+C:\Users\maksi\Documents\novachat\public\groups.js:990: .then(() => NovaChats.flash("Добавлено"))
+C:\Users\maksi\Documents\novachat\public\groups.js:1032: NovaChats.flash(on ? "Назначен администратором" : "Права сняты"),
+C:\Users\maksi\Documents\novachat\public\groups.js:1038: if (!window.confirm("Удалить " + nameOf(id) + "?")) return;
+C:\Users\maksi\Documents\novachat\public\groups.js:1130: node.append(titleBar("Комментарии"));
+C:\Users\maksi\Documents\novachat\public\groups.js:1141: body.append(el("div", "empty-note", "Комментариев пока нет"));
+C:\Users\maksi\Documents\novachat\public\i18n.js:133: ["Пароль (от 8 символов)", "Password (8+ characters)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:152: ["Введите имя (от 2 символов)", "Enter a name (2+ characters)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:327: "Администраторы (@username через запятую)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:331: "Участники (@username через запятую)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:377: ["Имя пользователя (@username)", "Username (@username)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:386: ["Добавить трек (до 5 МБ)", "Add a track (up to 5 MB)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:548: ["Ваш @username (если есть)", "Your @username (if any)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:557: "Опишите проблему подробнее (от 10 символов)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:810: "Подробности (для причины «Другое» обязательно)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:829: "Опишите причину подробнее (от 10 символов)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:864: "Опишите ситуацию подробнее (от 20 символов)",
+C:\Users\maksi\Documents\novachat\public\i18n.js:899: if (word.indexOf("подписчик") === 0)
+C:\Users\maksi\Documents\novachat\public\i18n.js:901: if (word.indexOf("участник") === 0) return one ? "member" : "members";
+C:\Users\maksi\Documents\novachat\public\i18n.js:906: return text.replace("сек.", "sec.").replace("мин.", "min.");
+C:\Users\maksi\Documents\novachat\public\i18n.js:912: /^(\d[\d\s.,]*) (подписчик\S*|участник\S*|администратор\S*)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:916: /^(\d{1,2}) ([а-яё]+\.?)(, \d{1,2}:\d{2})?$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:923: /^(\d{2}) ([а-яё]+\.?) (\d{4}) \((\d+) [а-яё]+\)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:941: [/^Ответ: (.+)$/, (m) => "Reply to " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:942: [/^Переслано от (.+)$/, (m) => "Forwarded from " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:943: [/^изм\. (.+)$/, (m) => "edited " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:944: [/^Комментарии · (.+)$/, (m) => "Comments · " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:945: [/^(.+) \(вы\)$/, (m) => m[1] + " (you)"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:946: [/^Удалить (.+)\?$/, (m) => "Remove " + m[1] + "?"],
+C:\Users\maksi\Documents\novachat\public\i18n.js:948: /^Название: не короче (\d+) символов$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:951: [/^Не найдены: (.+)$/, (m) => "Not found: " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:952: [/^Не удалось сохранить: (.+)$/, (m) => "Could not save: " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:953: [/^Код отправлен на (.+)$/, (m) => "Code sent to " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:954: [/^Подтверждение для (.+)$/, (m) => "Confirmation for " + m[1]],
+C:\Users\maksi\Documents\novachat\public\i18n.js:956: /^Демо-режим: письмо и SMS не отправляются\. Ваш код: (\d+)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:960: /^Слишком много запросов\. Подождите (.+)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:964: /^Слишком много попыток\. Подождите (.+)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:968: /^Слишком много неудачных попыток\. Попробуйте через (.+)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:972: /^Код уже отправлен\. Повторно запросить можно через (.+)$/,
+C:\Users\maksi\Documents\novachat\public\i18n.js:978: /^Подождите (.+) перед следующим обращением$/,
+C:\Users\maksi\Documents\novachat\public\index.html:267: <span>Пароль (от 8 символов)</span>
+C:\Users\maksi\Documents\novachat\public\index.html:608: <span>Добавить трек (до 5 МБ)</span>
+C:\Users\maksi\Documents\novachat\public\index.html:666: <!-- Меню действий (⋮ и «Настройки») -->
+C:\Users\maksi\Documents\novachat\public\index.html:686: <span>Имя пользователя (@username)</span>
+C:\Users\maksi\Documents\novachat\public\privacy.js:94: head.append(backBtn, el("h2", "", "Конфиденциальность"));
+C:\Users\maksi\Documents\novachat\public\privacy.js:104: const cancelBtn = el("button", "sheet-item cancel", "Отмена");
+C:\Users\maksi\Documents\novachat\public\privacy.js:130: group.append(el("div", "sgroup-title", "Кто видит вашу информацию"));
+C:\Users\maksi\Documents\novachat\public\profile.js:120: let avatarIndex = 0; // какое фото показано (0 = самое новое)
+C:\Users\maksi\Documents\novachat\public\profile.js:122: let pullStartY = null; // где начали тянуть (null = не тянем)
+C:\Users\maksi\Documents\novachat\public\profile.js:127: const urlCache = new Map(); // ключ IndexedDB -> object URL
+C:\Users\maksi\Documents\novachat\public\profile.js:208: plural(age, ["год", "года", "лет"]) +
+C:\Users\maksi\Documents\novachat\public\profile.js:286: blob ? resolve(blob) : reject(new Error("Не удалось сжать фото")),
+C:\Users\maksi\Documents\novachat\public\profile.js:293: reject(new Error("Не удалось открыть изображение"));
+C:\Users\maksi\Documents\novachat\public\profile.js:385: if (token !== photoToken) return; // пока грузили, открыли другое фото
+C:\Users\maksi\Documents\novachat\public\profile.js:410: return showError(profileError, "Выберите изображение");
+C:\Users\maksi\Documents\novachat\public\profile.js:425: if (!id || !confirm("Удалить это фото?")) return;
+C:\Users\maksi\Documents\novachat\public\profile.js:433: showError(profileError, "Не удалось удалить фото");
+C:\Users\maksi\Documents\novachat\public\profile.js:450: infoRow(user.bio || "Не указано", "О себе"),
+C:\Users\maksi\Documents\novachat\public\profile.js:457: rows.push(infoRow(formatBirthday(user.birthday), "День рождения"));
+C:\Users\maksi\Documents\novachat\public\profile.js:494: trackList.replaceChildren(el("li", "empty-note", "Пока нет треков"));
+C:\Users\maksi\Documents\novachat\public\profile.js:547: return showError(musicError, "Выберите аудио: mp3, ogg, wav или m4a");
+C:\Users\maksi\Documents\novachat\public\profile.js:549: return showError(musicError, "Файл больше 5 МБ. Выберите трек короче");
+C:\Users\maksi\Documents\novachat\public\profile.js:571: showError(musicError, "Не удалось удалить трек");
+C:\Users\maksi\Documents\novachat\public\profile.js:609: showError(profileError, "Не удалось открыть фото"),
+C:\Users\maksi\Documents\novachat\public\profile.js:662: openSheet("Профиль", items);
+C:\Users\maksi\Documents\novachat\public\profile.js:666: openSheet("Настройки", [
+C:\Users\maksi\Documents\novachat\public\profile.js:667: { label: "Сменить тему", icon: "sun", run: () => themeBtn.click() },
+C:\Users\maksi\Documents\novachat\public\profile.js:704: return showError(editError, "Имя: не короче 2 символов");
+C:\Users\maksi\Documents\novachat\public\profile.js:712: return showError(editError, "Дата рождения не может быть в будущем");
+C:\Users\maksi\Documents\novachat\public\profile.js:736: return showError(channelError, "Название канала: не короче 3 символов");
+C:\Users\maksi\Documents\novachat\public\profile.js:744: showError(channelError, err.message || "Не удалось создать канал");
+C:\Users\maksi\Documents\novachat\public\profile.js:785: showNote("Укажите @username в профиле, и здесь появится QR-код");
+C:\Users\maksi\Documents\novachat\public\profile.js:834: showError(profileError, "Не удалось перенести старые фото и музыку");
+C:\Users\maksi\Documents\novachat\public\profile.js:855: showError(profileError, err.message || "Не удалось добавить фото"),
+C:\Users\maksi\Documents\novachat\public\profile.js:864: showError(musicError, "Не удалось сохранить трек"),
+C:\Users\maksi\Documents\novachat\public\report.js:84: return showError("Укажите, на кого или что жалуетесь");
+C:\Users\maksi\Documents\novachat\public\report.js:85: if (!reason) return showError("Выберите причину жалобы");
+C:\Users\maksi\Documents\novachat\public\report.js:87: return showError("Опишите ситуацию подробнее (от 20 символов)");
+C:\Users\maksi\Documents\novachat\public\report.js:89: return showError("Укажите email или телефон, чтобы мы могли ответить");
+C:\Users\maksi\Documents\novachat\public\report.js:91: return showError("Подтвердите, что информация в жалобе верна");
+C:\Users\maksi\Documents\novachat\public\reports.js:48: if (target.type === "user") return "Пользователь: " + target.name;
+C:\Users\maksi\Documents\novachat\public\reports.js:49: if (target.type === "conv") return "Чат: " + target.name;
+C:\Users\maksi\Documents\novachat\public\reports.js:83: el("h2", "", "Пожаловаться"),
+C:\Users\maksi\Documents\novachat\public\reports.js:120: area.placeholder = "Подробности (для причины «Другое» обязательно)";
+C:\Users\maksi\Documents\novachat\public\reports.js:123: const cancel = el("button", "ghost-btn", "Отмена");
+C:\Users\maksi\Documents\novachat\public\reports.js:125: const submit = el("button", "primary-btn", "Отправить");
+C:\Users\maksi\Documents\novachat\public\reports.js:138: say("Выберите причину");
+C:\Users\maksi\Documents\novachat\public\reports.js:142: say("Опишите причину подробнее (от 10 символов)");
+C:\Users\maksi\Documents\novachat\public\reports.js:149: NovaChats.flash("Жалоба отправлена. Спасибо");
+C:\Users\maksi\Documents\novachat\public\security.js:41: NovaChats.flash(err && err.message ? err.message : "Ошибка");
+C:\Users\maksi\Documents\novachat\public\security.js:60: if (s.current) title.append(el("span", "dev-badge", "этот сеанс"));
+C:\Users\maksi\Documents\novachat\public\security.js:62: text.append(el("span", "ssub", "IP " + (s.ip ? s.ip : "неизвестен")));
+C:\Users\maksi\Documents\novachat\public\security.js:69: " · активность " +
+C:\Users\maksi\Documents\novachat\public\security.js:76: const end = el("button", "dev-end", "Завершить");
+C:\Users\maksi\Documents\novachat\public\security.js:79: if (!window.confirm("Завершить сеанс: " + s.label + "?")) return;
+C:\Users\maksi\Documents\novachat\public\security.js:86: NovaChats.flash("Сеанс завершён");
+C:\Users\maksi\Documents\novachat\public\security.js:103: target.replaceChildren(el("p", "dev-note", "Загружаем..."));
+C:\Users\maksi\Documents\novachat\public\security.js:127: if (!window.confirm("Завершить все сеансы, кроме этого?")) return;
+C:\Users\maksi\Documents\novachat\public\security.js:130: NovaChats.flash("Завершено сеансов: " + res.removed);
+C:\Users\maksi\Documents\novachat\public\security.js:156: head.append(back, el("h2", "", "Устройства"));
+C:\Users\maksi\Documents\novachat\public\settings.js:97: return window.NovaI18n.lang() === "en" ? "English" : "Русский";
+C:\Users\maksi\Documents\novachat\public\support.js:176: const node = newScreen("Вопросы о NovaChat", close);
+C:\Users\maksi\Documents\novachat\public\support.js:184: const ask = el("button", "primary-btn sup-cta", "Написать в поддержку");
+C:\Users\maksi\Documents\novachat\public\support.js:196: const node = newScreen("Поддержка", () =>
+C:\Users\maksi\Documents\novachat\public\support.js:201: body.append(el("div", "sgroup-title", "Тема"));
+C:\Users\maksi\Documents\novachat\public\support.js:220: field(form, "Ваше имя", "name", 60, false);
+C:\Users\maksi\Documents\novachat\public\support.js:221: field(form, "Ваш @username (если есть)", "username", 32, false);
+C:\Users\maksi\Documents\novachat\public\support.js:222: field(form, "Email или телефон аккаунта", "contact", 120, false);
+C:\Users\maksi\Documents\novachat\public\support.js:223: field(form, "Что случилось", "text", 2000, true);
+C:\Users\maksi\Documents\novachat\public\support.js:229: const submit = el("button", "primary-btn", "Отправить обращение");
+C:\Users\maksi\Documents\novachat\public\support.js:239: say("Укажите email или телефон, привязанные к аккаунту");
+C:\Users\maksi\Documents\novachat\public\support.js:243: say("Опишите проблему подробнее (от 10 символов)");
+C:\Users\maksi\Documents\novachat\public\support.js:271: const node = newScreen("Поддержка", close);
+C:\Users\maksi\Documents\novachat\public\support.js:275: el("div", "sup-title", "Обращение отправлено"),
+C:\Users\maksi\Documents\novachat\public\support.js:282: const ok = el("button", "primary-btn sup-cta", "Готово");
+C:\Users\maksi\Documents\novachat\public\userview.js:68: screen.remove(); // вместе с экраном уходят полоски и звук
+C:\Users\maksi\Documents\novachat\public\userview.js:79: prev.setAttribute("aria-label", "Предыдущее фото");
+C:\Users\maksi\Documents\novachat\public\userview.js:82: next.setAttribute("aria-label", "Следующее фото");
+C:\Users\maksi\Documents\novachat\public\userview.js:114: if (current !== request) return; // пока грузили, открыли другое фото
+C:\Users\maksi\Documents\novachat\public\userview.js:147: section.append(el("h3", "", "Музыка"));
+C:\Users\maksi\Documents\novachat\public\userview.js:179: section.append(el("h3", "", "Канал"));
+C:\Users\maksi\Documents\novachat\public\userview.js:184: el("span", "", ch.about || "Без описания"),
+C:\Users\maksi\Documents\novachat\public\userview.js:190: plural(count, ["подписчик", "подписчика", "подписчиков"]),
+C:\Users\maksi\Documents\novachat\public\userview.js:211: const leave = el("button", "link-btn", "Отписаться");
+C:\Users\maksi\Documents\novachat\public\userview.js:243: if (person.official) status = "официальный бот";
+C:\Users\maksi\Documents\novachat\public\userview.js:244: else if (isMe) status = "это ваш аккаунт";
+C:\Users\maksi\Documents\novachat\public\userview.js:251: pact("comment", "Написать", () => {
+C:\Users\maksi\Documents\novachat\public\userview.js:258: pact("rep-flag", "Пожаловаться", () =>
+C:\Users\maksi\Documents\novachat\public\userview.js:269: info.append(infoRow(person.bio || "Не указано", "О себе"));
+C:\Users\maksi\Documents\novachat\lib\admin.js:53: "messages.view_reported", // открыть сообщение из жалобы (с причиной)
+C:\Users\maksi\Documents\novachat\lib\admin.js:174: out.push("ADMIN_KEY не задан: вход в NovaControl с 2FA не заработает");
+C:\Users\maksi\Documents\novachat\lib\admin.js:176: out.push("ADMIN_KEY слишком короткий: нужно минимум 32 символа");
+C:\Users\maksi\Documents\novachat\lib\admin.js:178: out.push("FOUNDER_USERNAME не задан: Founder не назначится");
+C:\Users\maksi\Documents\novachat\lib\admin.js:318: throw new AdminError(400, "Введите 6 цифр из приложения");
+C:\Users\maksi\Documents\novachat\lib\admin.js:336: throw new AdminError(403, "Недостаточно прав");
+C:\Users\maksi\Documents\novachat\lib\admin.js:393: throw new AdminError(401, "Сессия входа истекла. Войдите заново");
+C:\Users\maksi\Documents\novachat\lib\admin.js:420: if (!row) throw new AdminError(401, "Войдите в NovaControl");
+C:\Users\maksi\Documents\novachat\lib\admin.js:425: throw new AdminError(401, "Сессия закончилась. Войдите снова");
+C:\Users\maksi\Documents\novachat\lib\admin.js:437: if (!role) throw new AdminError(403, "Доступ к NovaControl закрыт");
+C:\Users\maksi\Documents\novachat\lib\admin.js:480: throw new AdminError(400, "2FA уже настроена: введите код из приложения");
+C:\Users\maksi\Documents\novachat\lib\admin.js:493: throw new AdminError(400, "Сначала откройте настройку 2FA");
+C:\Users\maksi\Documents\novachat\lib\admin.js:532: throw new AdminError(400, "Сначала войдите с паролем");
+C:\Users\maksi\Documents\novachat\lib\admin.js:544: if (!row) throw new AdminError(400, "2FA не настроена для этого аккаунта");
+C:\Users\maksi\Documents\novachat\lib\admin.js:555: throw new AdminError(400, "Неверный код");
+C:\Users\maksi\Documents\novachat\lib\admin.js:603: throw new AdminError(403, "Нельзя менять свою роль");
+C:\Users\maksi\Documents\novachat\lib\admin.js:606: if (!target) throw new AdminError(404, "Пользователь не найден");
+C:\Users\maksi\Documents\novachat\lib\admin.js:608: throw new AdminError(403, "Роль этого аккаунта задаётся автоматически");
+C:\Users\maksi\Documents\novachat\lib\admin.js:613: throw new AdminError(403, "Роль Founder нельзя изменить из панели");
+C:\Users\maksi\Documents\novachat\lib\admin.js:615: throw new AdminError(403, "Нельзя менять роль, которая не ниже вашей");
+C:\Users\maksi\Documents\novachat\lib\admin.js:627: throw new AdminError(400, "Такой роли нет");
+C:\Users\maksi\Documents\novachat\lib\admin.js:629: throw new AdminError(403, "Нельзя выдать роль не ниже своей");
+C:\Users\maksi\Documents\novachat\lib\mail.js:155: (entry.name ? entry.name : "не указано") +
+C:\Users\maksi\Documents\novachat\lib\mail.js:160: "Аккаунт (id): " +
+C:\Users\maksi\Documents\novachat\lib\mail.js:161: (entry.userId ? entry.userId : "не вошёл в аккаунт") +
+C:\Users\maksi\Documents\novachat\lib\mail.js:164: (entry.contact ? entry.contact : "не указан") +
+C:\Users\maksi\Documents\novachat\lib\moderation.js:129: if (u === null) throw new admin.AdminError(404, "Пользователь не найден");
+C:\Users\maksi\Documents\novachat\lib\moderation.js:169: throw new admin.AdminError(403, "Нельзя применить это к себе");
+C:\Users\maksi\Documents\novachat\lib\moderation.js:172: throw new admin.AdminError(404, "Пользователь не найден");
+C:\Users\maksi\Documents\novachat\lib\moderation.js:221: if (until === null) return "Срок: навсегда.";
+C:\Users\maksi\Documents\novachat\lib\moderation.js:225: return "Срок до " + when + " (мск).";
+C:\Users\maksi\Documents\novachat\lib\moderation.js:236: return head + " Причина: " + reason + ". " + untilText(until) + tail;
+C:\Users\maksi\Documents\novachat\lib\moderation.js:309: throw new admin.AdminError(400, "Выберите правило из списка");
+C:\Users\maksi\Documents\novachat\lib\moderation.js:336: throw new admin.AdminError(404, "Нет такого действия");
+C:\Users\maksi\Documents\novachat\lib\reports.js:67: if (REASONS.indexOf(reason) === -1) return "Выберите причину жалобы";
+C:\Users\maksi\Documents\novachat\lib\reports.js:69: return "Опишите причину подробнее (от 10 символов)";
+C:\Users\maksi\Documents\novachat\lib\rules.js:383: "<p><strong>Как читать код.</strong> NC — NovaChat. Первое число — пункт, второе — артикул (статья внутри пункта), число в скобках — правило внутри статьи.</p>",
+C:\Users\maksi\Documents\novachat\lib\rules.js:387: out.push("<h2>Пункт " + s.no + ". " + escapeHtml(s.title) + "</h2>");
+C:\Users\maksi\Documents\novachat\lib\security.js:60: return text + " (мск)";
+C:\Users\maksi\Documents\novachat\lib\security.js:75: if (/iPhone|iPad/.test(text)) system = "iPhone или iPad";
+C:\Users\maksi\Documents\novachat\lib\security.js:168: (ip ? ip : "неизвестен") +
+C:\Users\maksi\Documents\novachat\lib\security.js:194: (ip ? ip : "неизвестен") +
+C:\Users\maksi\Documents\novachat\lib\security.js:213: (ip ? ip : "неизвестен") +
+C:\Users\maksi\Documents\novachat\lib\security.js:225: notify(store, userId, "report-decided", result + "\n\nВремя: " + fmt(now), {
+C:\Users\maksi\Documents\novachat\PRIVACY.md:5: Этот документ объясняет, какие персональные данные собирает NovaChat (далее «Сервис»), зачем, как долго их хранит и какие права есть у вас. Продолжая пользоваться Сервисом, вы соглашаетесь с этой политикой. Если не согласны, прекратите использование Сервиса.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:10: Связь с оператором: [supportnovachat@gmail.com](mailto:supportnovachat@gmail.com).
+C:\Users\maksi\Documents\novachat\PRIVACY.md:14: При регистрации: имя, email или номер телефона, пароль в виде хеша (сам пароль мы не храним и не можем его прочитать), дата регистрации.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:16: Профиль: @username, описание «О себе», дата рождения (по желанию), фото профиля, треки, добавленные в профиль, выбранный фон QR-кода, данные канала или группы (название, описание, фото, баннер).
+C:\Users\maksi\Documents\novachat\PRIVACY.md:18: Содержимое общения: сообщения, ответы, пересланные сообщения, реакции, комментарии, закрепления, отметки о прочтении (кто и когда прочитал).
+C:\Users\maksi\Documents\novachat\PRIVACY.md:20: Технические данные: IP-адрес и тип браузера (user agent) при входе и в сессиях, время последней активности, журнал входов и действий в аккаунте.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:26: Файлы: фото профиля, музыка из профиля, фото и баннеры каналов и групп хранятся на сервере. Копия этих файлов сохраняется в вашем браузере (IndexedDB), чтобы они открывались быстрее.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:28: В вашем браузере: токен входа (до закрытия вкладки), настройки оформления, языка и анимаций (localStorage) и копия файлов для быстрой загрузки (IndexedDB).
+C:\Users\maksi\Documents\novachat\PRIVACY.md:49: - Google LLC (Gmail). Через него отправляются коды подтверждения и обращения в поддержку: адрес получателя и текст письма.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:51: - cdnjs (Cloudflare). При открытии страницы браузер загружает с этого сервиса библиотеку для QR-кода, поэтому IP-адрес передаётся ему.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:62: - аккаунт, сообщения, каналы и группы: до удаления аккаунта (порядок в разделе 7);
+C:\Users\maksi\Documents\novachat\PRIVACY.md:76: - подать жалобу в Роскомнадзор ([rkn.gov.ru](https://rkn.gov.ru)) или в суд.
+C:\Users\maksi\Documents\novachat\PRIVACY.md:85: - доступ администраторов разделён по ролям, вход в панель защищён вторым фактором (одноразовый код TOTP);
+C:\Users\maksi\Documents\novachat\PRIVACY.md:101: По вопросам обработки данных: [supportnovachat@gmail.com](mailto:supportnovachat@gmail.com) или раздел «Настройки → Поддержка» в приложении.
+C:\Users\maksi\Documents\novachat\TERMS.md:5: Соглашение регулирует отношения между вами и оператором NovaChat (далее «Администрация»). Регистрируясь или продолжая пользоваться Сервисом, вы принимаете его условия и [Политику конфиденциальности](/privacy).
+C:\Users\maksi\Documents\novachat\TERMS.md:37: - публиковать материалы, нарушающие закон: призывы к насилию, экстремизм, материалы сексуального характера с участием несовершеннолетних (такие материалы блокируются, а информация передаётся в правоохранительные органы);
+C:\Users\maksi\Documents\novachat\TERMS.md:103: Обработка персональных данных описана в [Политике конфиденциальности](/privacy). Пользуясь Сервисом, вы подтверждаете, что ознакомлены с ней.
+C:\Users\maksi\Documents\novachat\TERMS.md:107: Программный код, дизайн, логотип и название NovaChat принадлежат оператору. Копирование и использование без письменного разрешения запрещены (см. LICENSE).
+C:\Users\maksi\Documents\novachat\TERMS.md:119: [supportnovachat@gmail.com](mailto:supportnovachat@gmail.com)

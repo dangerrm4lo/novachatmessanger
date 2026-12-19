@@ -1,22 +1,33 @@
 {
   "name": "novachat",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "0.9",
+  "description": "A brand-new messanger service - Future of messaging is already here.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server/index.js",
-    "dev": "node --env-file=.env server/index.js"
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server.js",
+    "test": "node --test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "backup": "node scripts/backup.js"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "dangerrm4lo",
+  "license": "MIT",
   "type": "commonjs",
   "dependencies": {
-    "bcryptjs": "^3.0.3",
-    "express": "^5.3.0",
-    "jsonwebtoken": "^9.0.3",
-    "pg": "^8.23.1",
-    "socket.io": "^4.8.4"
+    "nodemailer": "^10.6.6",
+    "ws": "^8.23.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
   }
 }
